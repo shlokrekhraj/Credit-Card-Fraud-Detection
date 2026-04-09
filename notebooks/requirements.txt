@@ -1,0 +1,22 @@
+# Core
+numpy==1.26.4
+pandas==2.2.2
+
+# Machine Learning
+scikit-learn==1.5.1
+xgboost==2.1.1
+
+# Imbalance handling
+imbalanced-learn==0.12.3
+
+# Explainability
+shap==0.46.0
+
+# Visualization
+matplotlib==3.9.0
+
+# Dashboard
+streamlit==1.49.1
+
+# Utilities
+joblib==1.4.2

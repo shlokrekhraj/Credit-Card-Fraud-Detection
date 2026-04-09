@@ -1,0 +1,221 @@
+report
+"
+    Transaction Analysis Report:
+
+    - Fraud Probability: 0.36
+    - System Decision: APPROVE
+
+    Key Factors:
+    [('card6', np.float64(0.555895522361403)), ('TransactionAmt', np.float64(-0.21038622882813104)), ('TransactionDT', np.float64(0.17774342987054217)), ('V70', np.float64(0.17413691833424597)), ('C13', np.float64(0.15332249295055958))]
+
+    Interpretation:
+    This transaction appears safe with low fraud probability and is approved."
+"
+    Transaction Analysis Report:
+
+    - Fraud Probability: 0.07
+    - System Decision: APPROVE
+
+    Key Factors:
+    [('D2', np.float64(0.4412667848797206)), ('V308', np.float64(0.3224933101591585)), ('V317', np.float64(0.3059287825810917)), ('C13', np.float64(0.26408397743285406)), ('TransactionDT', np.float64(0.17986000924384563))]
+
+    Interpretation:
+    This transaction appears safe with low fraud probability and is approved."
+"
+    Transaction Analysis Report:
+
+    - Fraud Probability: 0.76
+    - System Decision: REJECT
+
+    Key Factors:
+    [('card1', np.float64(-0.25576447005413133)), ('C13', np.float64(-0.1706556441157768)), ('D15', np.float64(-0.14591988559117666)), ('card6', np.float64(-0.12400208029961672)), ('D4', np.float64(-0.11784625578357359))]
+
+    Interpretation:
+    This transaction is highly likely to be fraudulent and has been blocked to prevent financial risk."
+"
+    Transaction Analysis Report:
+
+    - Fraud Probability: 0.87
+    - System Decision: REJECT
+
+    Key Factors:
+    [('C14', np.float64(1.233677205538196)), ('DeviceInfo', np.float64(-0.3836057874874833)), ('R_emaildomain', np.float64(-0.37304606475530727)), ('C13', np.float64(0.3058644367634085)), ('TransactionDT', np.float64(0.25072706691439073))]
+
+    Interpretation:
+    This transaction is highly likely to be fraudulent and has been blocked to prevent financial risk."
+"
+    Transaction Analysis Report:
+
+    - Fraud Probability: 0.09
+    - System Decision: APPROVE
+
+    Key Factors:
+    [('card2', np.float64(-0.34434487210972076)), ('V70', np.float64(-0.28359133522300745)), ('addr1', np.float64(-0.1558753065815041)), ('D1', np.float64(-0.15323373212105593)), ('V91', np.float64(-0.13857606897034042))]
+
+    Interpretation:
+    This transaction appears safe with low fraud probability and is approved."
+"
+    Transaction Analysis Report:
+
+    - Fraud Probability: 0.26
+    - System Decision: APPROVE
+
+    Key Factors:
+    [('V317', np.float64(0.40237386822886556)), ('D2', np.float64(0.37090251039182126)), ('V308', np.float64(0.22828498736210895)), ('M6', np.float64(0.19033431051462293)), ('TransactionDT', np.float64(0.181500858279576))]
+
+    Interpretation:
+    This transaction appears safe with low fraud probability and is approved."
+"
+    Transaction Analysis Report:
+
+    - Fraud Probability: 0.21
+    - System Decision: APPROVE
+
+    Key Factors:
+    [('V258', np.float64(0.6997648397516938)), ('C13', np.float64(-0.536183160024299)), ('V102', np.float64(-0.3125137578771404)), ('V287', np.float64(-0.29736102354943017)), ('card1', np.float64(-0.276533113938828))]
+
+    Interpretation:
+    This transaction appears safe with low fraud probability and is approved."
+"
+    Transaction Analysis Report:
+
+    - Fraud Probability: 0.23
+    - System Decision: APPROVE
+
+    Key Factors:
+    [('V70', np.float64(-0.23212842114279808)), ('V312', np.float64(0.21969090976049782)), ('C13', np.float64(0.21131922395748431)), ('TransactionDT', np.float64(0.1765567400969764)), ('C5', np.float64(-0.16360783464620388))]
+
+    Interpretation:
+    This transaction appears safe with low fraud probability and is approved."
+"
+    Transaction Analysis Report:
+
+    - Fraud Probability: 0.45
+    - System Decision: APPROVE
+
+    Key Factors:
+    [('C13', np.float64(-0.629682319110035)), ('V285', np.float64(-0.39593887846037923)), ('V287', np.float64(-0.2395954868475805)), ('V310', np.float64(-0.20057125909911153)), ('card1', np.float64(0.1926971322374135))]
+
+    Interpretation:
+    This transaction appears safe with low fraud probability and is approved."
+"
+    Transaction Analysis Report:
+
+    - Fraud Probability: 0.12
+    - System Decision: APPROVE
+
+    Key Factors:
+    [('card2', np.float64(-0.2800206506731557)), ('V70', np.float64(-0.255664969354423)), ('D3', np.float64(-0.1331296034518124)), ('V91', np.float64(-0.12782469909568162)), ('addr1', np.float64(-0.11739502795803583))]
+
+    Interpretation:
+    This transaction appears safe with low fraud probability and is approved."
+"
+    Transaction Analysis Report:
+
+    - Fraud Probability: 0.35
+    - System Decision: APPROVE
+
+    Key Factors:
+    [('V317', np.float64(0.48677864603287224)), ('TransactionAmt', np.float64(-0.35101702553604247)), ('C13', np.float64(0.2438101956564945)), ('card1', np.float64(0.18573464086739974)), ('V70', np.float64(0.1635062948070976))]
+
+    Interpretation:
+    This transaction appears safe with low fraud probability and is approved."
+"
+    Transaction Analysis Report:
+
+    - Fraud Probability: 0.18
+    - System Decision: APPROVE
+
+    Key Factors:
+    [('V70', np.float64(-0.2978347060634895)), ('M6', np.float64(0.1580129260619798)), ('V91', np.float64(-0.15429159053270802)), ('TransactionAmt', np.float64(-0.14487105422507107)), ('card1', np.float64(-0.13406009529263793))]
+
+    Interpretation:
+    This transaction appears safe with low fraud probability and is approved."
+"
+    Transaction Analysis Report:
+
+    - Fraud Probability: 0.33
+    - System Decision: APPROVE
+
+    Key Factors:
+    [('TransactionAmt', np.float64(0.5911570153047538)), ('V70', np.float64(-0.19700122282080867)), ('C5', np.float64(-0.15206171921010356)), ('V91', np.float64(-0.1389146988363657)), ('D15', np.float64(-0.12499164445712499))]
+
+    Interpretation:
+    This transaction appears safe with low fraud probability and is approved."
+"
+    Transaction Analysis Report:
+
+    - Fraud Probability: 0.40
+    - System Decision: APPROVE
+
+    Key Factors:
+    [('D1', np.float64(-0.23189462896122326)), ('D3', np.float64(-0.2310753596040259)), ('card1', np.float64(0.17644484808755473)), ('D4', np.float64(-0.16005564925293633)), ('D2', np.float64(-0.13157415610418194))]
+
+    Interpretation:
+    This transaction appears safe with low fraud probability and is approved."
+"
+    Transaction Analysis Report:
+
+    - Fraud Probability: 0.37
+    - System Decision: APPROVE
+
+    Key Factors:
+    [('TransactionAmt', np.float64(-0.27670144901711574)), ('card6', np.float64(-0.18271437844115263)), ('M5', np.float64(-0.16189911328517453)), ('V70', np.float64(0.14743315665809176)), ('TransactionDT', np.float64(0.13872529716870852))]
+
+    Interpretation:
+    This transaction appears safe with low fraud probability and is approved."
+"
+    Transaction Analysis Report:
+
+    - Fraud Probability: 0.10
+    - System Decision: APPROVE
+
+    Key Factors:
+    [('V70', np.float64(-0.36804375904952674)), ('C14', np.float64(-0.22621640161062395)), ('C11', np.float64(0.18834409858646634)), ('V91', np.float64(-0.16195042749917848)), ('C5', np.float64(-0.1441547005941185))]
+
+    Interpretation:
+    This transaction appears safe with low fraud probability and is approved."
+"
+    Transaction Analysis Report:
+
+    - Fraud Probability: 0.11
+    - System Decision: APPROVE
+
+    Key Factors:
+    [('card1', np.float64(0.319967403283702)), ('D11', np.float64(-0.2843284243461868)), ('card2', np.float64(0.23756843728010144)), ('V312', np.float64(0.1957302183328706)), ('card5', np.float64(0.19519754704236347))]
+
+    Interpretation:
+    This transaction appears safe with low fraud probability and is approved."
+"
+    Transaction Analysis Report:
+
+    - Fraud Probability: 0.25
+    - System Decision: APPROVE
+
+    Key Factors:
+    [('TransactionAmt', np.float64(-0.24151440043273512)), ('card6', np.float64(-0.1679604896344878)), ('M5', np.float64(-0.16630898900479932)), ('TransactionDT', np.float64(0.15463552480153384)), ('V70', np.float64(0.1540772611732795))]
+
+    Interpretation:
+    This transaction appears safe with low fraud probability and is approved."
+"
+    Transaction Analysis Report:
+
+    - Fraud Probability: 0.26
+    - System Decision: APPROVE
+
+    Key Factors:
+    [('P_emaildomain', np.float64(-0.17565047067668657)), ('TransactionDT', np.float64(0.15235493854327675)), ('V70', np.float64(0.14586763388683632)), ('card6', np.float64(-0.13732650431923857)), ('C13', np.float64(0.12795176248774873))]
+
+    Interpretation:
+    This transaction appears safe with low fraud probability and is approved."
+"
+    Transaction Analysis Report:
+
+    - Fraud Probability: 0.17
+    - System Decision: APPROVE
+
+    Key Factors:
+    [('C2', np.float64(0.3029991899621263)), ('V308', np.float64(0.16589777829716318)), ('card2', np.float64(-0.16486692067153125)), ('V70', np.float64(0.15078392719670028)), ('M6', np.float64(0.14726478892010159))]
+
+    Interpretation:
+    This transaction appears safe with low fraud probability and is approved."

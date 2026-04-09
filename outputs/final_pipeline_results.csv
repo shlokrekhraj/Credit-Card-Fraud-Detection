@@ -1,0 +1,451 @@
+probability,decision,report
+0.3595454791635465,APPROVE,"
+    Transaction 0:
+
+    Probability: 0.36
+    Decision: APPROVE
+
+    Explanation:
+    [('card6', np.float64(0.555895522361403)), ('TransactionAmt', np.float64(-0.21038622882813104)), ('TransactionDT', np.float64(0.17774342987054217)), ('V70', np.float64(0.17413691833424597)), ('C13', np.float64(0.15332249295055958))]
+    "
+0.07170140447345251,APPROVE,"
+    Transaction 1:
+
+    Probability: 0.07
+    Decision: APPROVE
+
+    Explanation:
+    [('D2', np.float64(0.4412667848797206)), ('V308', np.float64(0.3224933101591585)), ('V317', np.float64(0.3059287825810917)), ('C13', np.float64(0.26408397743285406)), ('TransactionDT', np.float64(0.17986000924384563))]
+    "
+0.7618159696881174,REJECT,"
+    Transaction 2:
+
+    Probability: 0.76
+    Decision: REJECT
+
+    Explanation:
+    [('card1', np.float64(-0.25576447005413133)), ('C13', np.float64(-0.1706556441157768)), ('D15', np.float64(-0.14591988559117666)), ('card6', np.float64(-0.12400208029961672)), ('D4', np.float64(-0.11784625578357359))]
+    "
+0.8746914732317476,REJECT,"
+    Transaction 3:
+
+    Probability: 0.87
+    Decision: REJECT
+
+    Explanation:
+    [('C14', np.float64(1.233677205538196)), ('DeviceInfo', np.float64(-0.3836057874874833)), ('R_emaildomain', np.float64(-0.37304606475530727)), ('C13', np.float64(0.3058644367634085)), ('TransactionDT', np.float64(0.25072706691439073))]
+    "
+0.08652146066471664,APPROVE,"
+    Transaction 4:
+
+    Probability: 0.09
+    Decision: APPROVE
+
+    Explanation:
+    [('card2', np.float64(-0.34434487210972076)), ('V70', np.float64(-0.28359133522300745)), ('addr1', np.float64(-0.1558753065815041)), ('D1', np.float64(-0.15323373212105593)), ('V91', np.float64(-0.13857606897034042))]
+    "
+0.2559198680376194,APPROVE,"
+    Transaction 5:
+
+    Probability: 0.26
+    Decision: APPROVE
+
+    Explanation:
+    [('V317', np.float64(0.40237386822886556)), ('D2', np.float64(0.37090251039182126)), ('V308', np.float64(0.22828498736210895)), ('M6', np.float64(0.19033431051462293)), ('TransactionDT', np.float64(0.181500858279576))]
+    "
+0.2101636367787617,APPROVE,"
+    Transaction 6:
+
+    Probability: 0.21
+    Decision: APPROVE
+
+    Explanation:
+    [('V258', np.float64(0.6997648397516938)), ('C13', np.float64(-0.536183160024299)), ('V102', np.float64(-0.3125137578771404)), ('V287', np.float64(-0.29736102354943017)), ('card1', np.float64(-0.276533113938828))]
+    "
+0.22629440873148388,APPROVE,"
+    Transaction 7:
+
+    Probability: 0.23
+    Decision: APPROVE
+
+    Explanation:
+    [('V70', np.float64(-0.23212842114279808)), ('V312', np.float64(0.21969090976049782)), ('C13', np.float64(0.21131922395748431)), ('TransactionDT', np.float64(0.1765567400969764)), ('C5', np.float64(-0.16360783464620388))]
+    "
+0.45399423398993005,APPROVE,"
+    Transaction 8:
+
+    Probability: 0.45
+    Decision: APPROVE
+
+    Explanation:
+    [('C13', np.float64(-0.629682319110035)), ('V285', np.float64(-0.39593887846037923)), ('V287', np.float64(-0.2395954868475805)), ('V310', np.float64(-0.20057125909911153)), ('card1', np.float64(0.1926971322374135))]
+    "
+0.119939569067464,APPROVE,"
+    Transaction 9:
+
+    Probability: 0.12
+    Decision: APPROVE
+
+    Explanation:
+    [('card2', np.float64(-0.2800206506731557)), ('V70', np.float64(-0.255664969354423)), ('D3', np.float64(-0.1331296034518124)), ('V91', np.float64(-0.12782469909568162)), ('addr1', np.float64(-0.11739502795803583))]
+    "
+0.34887451246216633,APPROVE,"
+    Transaction 10:
+
+    Probability: 0.35
+    Decision: APPROVE
+
+    Explanation:
+    [('V317', np.float64(0.48677864603287224)), ('TransactionAmt', np.float64(-0.35101702553604247)), ('C13', np.float64(0.2438101956564945)), ('card1', np.float64(0.18573464086739974)), ('V70', np.float64(0.1635062948070976))]
+    "
+0.17993187648902612,APPROVE,"
+    Transaction 11:
+
+    Probability: 0.18
+    Decision: APPROVE
+
+    Explanation:
+    [('V70', np.float64(-0.2978347060634895)), ('M6', np.float64(0.1580129260619798)), ('V91', np.float64(-0.15429159053270802)), ('TransactionAmt', np.float64(-0.14487105422507107)), ('card1', np.float64(-0.13406009529263793))]
+    "
+0.3259339940643326,APPROVE,"
+    Transaction 12:
+
+    Probability: 0.33
+    Decision: APPROVE
+
+    Explanation:
+    [('TransactionAmt', np.float64(0.5911570153047538)), ('V70', np.float64(-0.19700122282080867)), ('C5', np.float64(-0.15206171921010356)), ('V91', np.float64(-0.1389146988363657)), ('D15', np.float64(-0.12499164445712499))]
+    "
+0.4008238969145096,APPROVE,"
+    Transaction 13:
+
+    Probability: 0.40
+    Decision: APPROVE
+
+    Explanation:
+    [('D1', np.float64(-0.23189462896122326)), ('D3', np.float64(-0.2310753596040259)), ('card1', np.float64(0.17644484808755473)), ('D4', np.float64(-0.16005564925293633)), ('D2', np.float64(-0.13157415610418194))]
+    "
+0.3731009610983001,APPROVE,"
+    Transaction 14:
+
+    Probability: 0.37
+    Decision: APPROVE
+
+    Explanation:
+    [('TransactionAmt', np.float64(-0.27670144901711574)), ('card6', np.float64(-0.18271437844115263)), ('M5', np.float64(-0.16189911328517453)), ('V70', np.float64(0.14743315665809176)), ('TransactionDT', np.float64(0.13872529716870852))]
+    "
+0.09549250516989384,APPROVE,"
+    Transaction 15:
+
+    Probability: 0.10
+    Decision: APPROVE
+
+    Explanation:
+    [('V70', np.float64(-0.36804375904952674)), ('C14', np.float64(-0.22621640161062395)), ('C11', np.float64(0.18834409858646634)), ('V91', np.float64(-0.16195042749917848)), ('C5', np.float64(-0.1441547005941185))]
+    "
+0.10769656651838053,APPROVE,"
+    Transaction 16:
+
+    Probability: 0.11
+    Decision: APPROVE
+
+    Explanation:
+    [('card1', np.float64(0.319967403283702)), ('D11', np.float64(-0.2843284243461868)), ('card2', np.float64(0.23756843728010144)), ('V312', np.float64(0.1957302183328706)), ('card5', np.float64(0.19519754704236347))]
+    "
+0.25096453467491486,APPROVE,"
+    Transaction 17:
+
+    Probability: 0.25
+    Decision: APPROVE
+
+    Explanation:
+    [('TransactionAmt', np.float64(-0.24151440043273512)), ('card6', np.float64(-0.1679604896344878)), ('M5', np.float64(-0.16630898900479932)), ('TransactionDT', np.float64(0.15463552480153384)), ('V70', np.float64(0.1540772611732795))]
+    "
+0.2624257496796311,APPROVE,"
+    Transaction 18:
+
+    Probability: 0.26
+    Decision: APPROVE
+
+    Explanation:
+    [('P_emaildomain', np.float64(-0.17565047067668657)), ('TransactionDT', np.float64(0.15235493854327675)), ('V70', np.float64(0.14586763388683632)), ('card6', np.float64(-0.13732650431923857)), ('C13', np.float64(0.12795176248774873))]
+    "
+0.1715073074807607,APPROVE,"
+    Transaction 19:
+
+    Probability: 0.17
+    Decision: APPROVE
+
+    Explanation:
+    [('C2', np.float64(0.3029991899621263)), ('V308', np.float64(0.16589777829716318)), ('card2', np.float64(-0.16486692067153125)), ('V70', np.float64(0.15078392719670028)), ('M6', np.float64(0.14726478892010159))]
+    "
+0.041375530361212026,APPROVE,"
+    Transaction 20:
+
+    Probability: 0.04
+    Decision: APPROVE
+
+    Explanation:
+    [('C11', np.float64(0.20666494891127457)), ('card6', np.float64(-0.1859827192379879)), ('card5', np.float64(-0.16953806185106704)), ('V70', np.float64(0.12576469181501257)), ('TransactionDT', np.float64(0.12181044602057534))]
+    "
+0.3873965667637829,APPROVE,"
+    Transaction 21:
+
+    Probability: 0.39
+    Decision: APPROVE
+
+    Explanation:
+    [('TransactionDT', np.float64(0.2616444067887351)), ('C13', np.float64(0.1598375114764059)), ('V70', np.float64(0.13827492583142972)), ('id_06', np.float64(0.13109853521470513)), ('card6', np.float64(-0.1289099679878973))]
+    "
+0.11940003012252723,APPROVE,"
+    Transaction 22:
+
+    Probability: 0.12
+    Decision: APPROVE
+
+    Explanation:
+    [('TransactionAmt', np.float64(0.6064729107873427)), ('C8', np.float64(0.41978785830539483)), ('TransactionDT', np.float64(0.25443618724096745)), ('R_emaildomain', np.float64(0.2535028486416783)), ('id_31', np.float64(0.2455214832684346))]
+    "
+0.06963413134059081,APPROVE,"
+    Transaction 23:
+
+    Probability: 0.07
+    Decision: APPROVE
+
+    Explanation:
+    [('M5', np.float64(-0.26079927702410366)), ('P_emaildomain', np.float64(-0.1516355781372664)), ('M6', np.float64(0.15008435280030416)), ('card6', np.float64(-0.1332359296744472)), ('TransactionDT', np.float64(0.13250991406185808))]
+    "
+0.14129300265094213,APPROVE,"
+    Transaction 24:
+
+    Probability: 0.14
+    Decision: APPROVE
+
+    Explanation:
+    [('D2', np.float64(-0.38164110983216937)), ('D15', np.float64(-0.21146138940806763)), ('D3', np.float64(-0.16042136432587983)), ('M5', np.float64(-0.15698777720561877)), ('TransactionAmt', np.float64(-0.13440144328507228))]
+    "
+0.12075711087180659,APPROVE,"
+    Transaction 25:
+
+    Probability: 0.12
+    Decision: APPROVE
+
+    Explanation:
+    [('V70', np.float64(-0.2496886125047713)), ('M6', np.float64(0.18419491555535328)), ('card5', np.float64(0.15694322035975947)), ('V91', np.float64(-0.15096523301752068)), ('TransactionDT', np.float64(0.1215588481359849))]
+    "
+0.2889250547268647,APPROVE,"
+    Transaction 26:
+
+    Probability: 0.29
+    Decision: APPROVE
+
+    Explanation:
+    [('V258', np.float64(1.6647140529146642)), ('TransactionDT', np.float64(0.349751515102401)), ('card1', np.float64(-0.2370980611131161)), ('V37', np.float64(-0.2148626638516934)), ('id_17', np.float64(0.20247087922882173))]
+    "
+0.09365199760516275,APPROVE,"
+    Transaction 27:
+
+    Probability: 0.09
+    Decision: APPROVE
+
+    Explanation:
+    [('M5', np.float64(-0.2385534755991558)), ('TransactionDT', np.float64(0.16453775855000713)), ('card6', np.float64(-0.1506781228162219)), ('V70', np.float64(0.14546770562161604)), ('TransactionAmt', np.float64(-0.14436455930317474))]
+    "
+0.4972372983484246,APPROVE,"
+    Transaction 28:
+
+    Probability: 0.50
+    Decision: APPROVE
+
+    Explanation:
+    [('TransactionAmt', np.float64(0.43848260005370887)), ('V317', np.float64(0.4043469251020615)), ('C13', np.float64(0.25041722716824394)), ('V308', np.float64(0.21520410504058407)), ('card6', np.float64(-0.1940935687559689))]
+    "
+0.03403829663934148,APPROVE,"
+    Transaction 29:
+
+    Probability: 0.03
+    Decision: APPROVE
+
+    Explanation:
+    [('card6', np.float64(0.45277716970242005)), ('TransactionDT', np.float64(0.18251567080030826)), ('M5', np.float64(-0.16404824539969412)), ('D3', np.float64(-0.13794017651702017)), ('D15', np.float64(-0.13482244673874955))]
+    "
+0.13891582236836333,APPROVE,"
+    Transaction 30:
+
+    Probability: 0.14
+    Decision: APPROVE
+
+    Explanation:
+    [('C13', np.float64(-0.7562097958264179)), ('V102', np.float64(-0.3533629010797746)), ('C14', np.float64(-0.31963604831888315)), ('card1', np.float64(-0.2601490485349492)), ('V287', np.float64(-0.24717688760152126))]
+    "
+0.05993203878280997,APPROVE,"
+    Transaction 31:
+
+    Probability: 0.06
+    Decision: APPROVE
+
+    Explanation:
+    [('TransactionAmt', np.float64(-0.3225057298928073)), ('V70', np.float64(-0.27422683903230327)), ('C13', np.float64(-0.26700602009905217)), ('C14', np.float64(-0.22197891992485505)), ('C6', np.float64(-0.2092172502890078))]
+    "
+0.07009113953807512,APPROVE,"
+    Transaction 32:
+
+    Probability: 0.07
+    Decision: APPROVE
+
+    Explanation:
+    [('TransactionAmt', np.float64(0.4398050728287621)), ('V70', np.float64(-0.2548903357601723)), ('card2', np.float64(0.19251815229899097)), ('D1', np.float64(-0.15370570804810746)), ('V308', np.float64(0.1518660200626822))]
+    "
+0.08459408016746756,APPROVE,"
+    Transaction 33:
+
+    Probability: 0.08
+    Decision: APPROVE
+
+    Explanation:
+    [('card6', np.float64(0.4885514874248053)), ('V70', np.float64(-0.33881007566068927)), ('C1', np.float64(0.2589298446911335)), ('C11', np.float64(0.21590684644721075)), ('C5', np.float64(-0.20120100483376593))]
+    "
+0.11762797896563836,APPROVE,"
+    Transaction 34:
+
+    Probability: 0.12
+    Decision: APPROVE
+
+    Explanation:
+    [('card1', np.float64(-0.29968844507525516)), ('C13', np.float64(-0.2443530448390129)), ('V70', np.float64(-0.22186777288886003)), ('V91', np.float64(-0.1456715201062241)), ('M6', np.float64(-0.14047301778173815))]
+    "
+0.09154254358794457,APPROVE,"
+    Transaction 35:
+
+    Probability: 0.09
+    Decision: APPROVE
+
+    Explanation:
+    [('D2', np.float64(-0.19601948677076245)), ('M6', np.float64(0.17693490896956024)), ('D15', np.float64(-0.1558933883374656)), ('card2', np.float64(0.15484431687896472)), ('addr1', np.float64(-0.1269439356386974))]
+    "
+0.19299562771722623,APPROVE,"
+    Transaction 36:
+
+    Probability: 0.19
+    Decision: APPROVE
+
+    Explanation:
+    [('V70', np.float64(-0.2334110070225982)), ('C5', np.float64(-0.15582317601796553)), ('P_emaildomain', np.float64(-0.1493373811595353)), ('M6', np.float64(0.14862049145571807)), ('D3', np.float64(-0.13290318864442638))]
+    "
+0.2369966118195098,APPROVE,"
+    Transaction 37:
+
+    Probability: 0.24
+    Decision: APPROVE
+
+    Explanation:
+    [('V70', np.float64(-0.3056098427224251)), ('TransactionAmt', np.float64(0.23141624947524533)), ('card1', np.float64(-0.20948859729726022)), ('C5', np.float64(-0.18322292901282292)), ('C13', np.float64(-0.17668943445788896))]
+    "
+0.3503138212309193,APPROVE,"
+    Transaction 38:
+
+    Probability: 0.35
+    Decision: APPROVE
+
+    Explanation:
+    [('TransactionAmt', np.float64(-0.34959915089826094)), ('TransactionDT', np.float64(0.17362124840223692)), ('card6', np.float64(-0.16915213460257217)), ('M5', np.float64(-0.16453856409848824)), ('M6', np.float64(0.15278002230897517))]
+    "
+0.0470992676153888,APPROVE,"
+    Transaction 39:
+
+    Probability: 0.05
+    Decision: APPROVE
+
+    Explanation:
+    [('TransactionAmt', np.float64(-0.33254957123567186)), ('D2', np.float64(0.30763509399553496)), ('V70', np.float64(0.18546531891195484)), ('TransactionDT', np.float64(0.1717869765554341)), ('card6', np.float64(-0.16861970775417112))]
+    "
+0.05882120076804726,APPROVE,"
+    Transaction 40:
+
+    Probability: 0.06
+    Decision: APPROVE
+
+    Explanation:
+    [('TransactionAmt', np.float64(-0.4033736417633887)), ('V70', np.float64(-0.3235960914040219)), ('C13', np.float64(-0.3048129422127811)), ('C14', np.float64(-0.21568007245490778)), ('C11', np.float64(0.20366175289159458))]
+    "
+0.24805632785935236,APPROVE,"
+    Transaction 41:
+
+    Probability: 0.25
+    Decision: APPROVE
+
+    Explanation:
+    [('V70', np.float64(-0.2850896190690977)), ('card1', np.float64(0.1963007513081832)), ('V91', np.float64(-0.1535341229960165)), ('P_emaildomain', np.float64(-0.14153360305475013)), ('TransactionAmt', np.float64(-0.13255451955768127))]
+    "
+0.0474095880260288,APPROVE,"
+    Transaction 42:
+
+    Probability: 0.05
+    Decision: APPROVE
+
+    Explanation:
+    [('D1', np.float64(-0.24494924932278783)), ('D2', np.float64(-0.2317709606165058)), ('TransactionAmt', np.float64(0.23166220478803962)), ('D15', np.float64(-0.18415975203999074)), ('card2', np.float64(0.1800463901195435))]
+    "
+0.19005726544360113,APPROVE,"
+    Transaction 43:
+
+    Probability: 0.19
+    Decision: APPROVE
+
+    Explanation:
+    [('card6', np.float64(-0.17151430724671507)), ('TransactionDT', np.float64(0.16765936604759069)), ('V70', np.float64(0.15107803337977327)), ('card2', np.float64(-0.150768258178075)), ('TransactionAmt', np.float64(-0.13123127303666554))]
+    "
+0.10789886732896108,APPROVE,"
+    Transaction 44:
+
+    Probability: 0.11
+    Decision: APPROVE
+
+    Explanation:
+    [('V70', np.float64(-0.46095184181709303)), ('C14', np.float64(-0.29533896599459986)), ('C1', np.float64(0.23775559007041677)), ('V91', np.float64(-0.23291497417691917)), ('C11', np.float64(0.19067290850186935))]
+    "
+0.21289266766043186,APPROVE,"
+    Transaction 45:
+
+    Probability: 0.21
+    Decision: APPROVE
+
+    Explanation:
+    [('C13', np.float64(-0.7366073988406945)), ('V102', np.float64(-0.3533629010797746)), ('C14', np.float64(-0.319760954134199)), ('card1', np.float64(-0.25790624120663275)), ('V287', np.float64(-0.2473014858436791))]
+    "
+0.21327408847087112,APPROVE,"
+    Transaction 46:
+
+    Probability: 0.21
+    Decision: APPROVE
+
+    Explanation:
+    [('TransactionAmt', np.float64(0.4456776698422765)), ('P_emaildomain', np.float64(-0.37710397920904287)), ('V70', np.float64(-0.26659354928640583)), ('M4', np.float64(-0.2573850583838612)), ('card6', np.float64(0.24300827092745142))]
+    "
+0.24682713716651877,APPROVE,"
+    Transaction 47:
+
+    Probability: 0.25
+    Decision: APPROVE
+
+    Explanation:
+    [('V70', np.float64(-0.35694598795717397)), ('TransactionAmt', np.float64(-0.3380217190622808)), ('P_emaildomain', np.float64(-0.18196026704404666)), ('V91', np.float64(-0.17208433224517597)), ('TransactionDT', np.float64(0.1425781327860842))]
+    "
+0.1608543089103371,APPROVE,"
+    Transaction 48:
+
+    Probability: 0.16
+    Decision: APPROVE
+
+    Explanation:
+    [('C13', np.float64(-0.5010497854998608)), ('M6', np.float64(0.3890804181566452)), ('V317', np.float64(0.3556690946762648)), ('V296', np.float64(0.30320696286298554)), ('V308', np.float64(0.25720061306121456))]
+    "
+0.4930030768970236,APPROVE,"
+    Transaction 49:
+
+    Probability: 0.49
+    Decision: APPROVE
+
+    Explanation:
+    [('TransactionAmt', np.float64(0.5508077711064199)), ('D2', np.float64(-0.38227421361864894)), ('card6', np.float64(0.25235998320905395)), ('D15', np.float64(-0.24736504803839796)), ('V308', np.float64(0.2411123078683472))]
+    "

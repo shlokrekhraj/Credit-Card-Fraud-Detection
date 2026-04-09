@@ -1,0 +1,44 @@
+# config.yaml - Central Configuration for IEEE Fraud Detection Pipeline
+
+data:
+  train_transaction_path: "ieee-fraud-detection/train_transaction.csv"
+  train_identity_path: "ieee-fraud-detection/train_identity.csv"
+  test_transaction_path: "ieee-fraud-detection/test_transaction.csv"
+  test_identity_path: "ieee-fraud-detection/test_identity.csv"
+
+feature_engineering:
+  categorical_encoding: "frequency" # or label
+  time_feature_split: true
+  generate_interactions: true
+  imputation_strategy: "median"
+  unknown_categorical_flag: "unknown"
+
+model_params:
+  lightgbm:
+    objective: "binary"
+    metric: "auc"
+    boosting_type: "gbdt"
+    learning_rate: 0.05
+    num_leaves: 256
+    max_depth: -1
+    feature_fraction: 0.8
+    bagging_fraction: 0.8
+    bagging_freq: 5
+    n_estimators: 1000
+    early_stopping_rounds: 100
+    class_weight: "balanced"  # handles severe imbalance
+
+training:
+  cv_splits: 5
+  time_series_split: true
+
+thresholds:
+  default_decision: 0.5
+  adaptive_max_fpr: 0.10
+  risk_block: 0.7
+  risk_flag: 0.3
+
+ethics:
+  max_acceptable_fpr: 0.08
+  cost_false_positive: 10  # user loss
+  cost_false_negative: 100 # fraud loss
